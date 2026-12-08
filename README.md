@@ -63,43 +63,37 @@ A simulation-based research project focused on the characterization and computat
 
 ## 🛠️ Engineering Toolkit
 
-### Programming & Scientific Computing
+### 💻 Programming & Scientific Computing
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-### Aerospace & Communications
+### 🛰️ Aerospace & Communications
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/GNU%20Radio-FF6600?style=flat-square](https://img.shields.io/badge/GNU%20Radio-FF6600?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/RF%20Simulation-0F766E?style=flat-square](https://img.shields.io/badge/RF%20Simulation-0F766E?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Digital%20Signal%20Processing-1D4ED8?style=flat-square](https://img.shields.io/badge/Digital%20Signal%20Processing-1D4ED8?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/CubeSat-334155?style=flat-square](https://img.shields.io/badge/CubeSat-334155?style=flat-square)" />
-\</p>
+![GNU Radio](https://img.shields.io/badge/GNU%20Radio-FF6600?style=flat-square)
+![RF Simulation](https://img.shields.io/badge/RF%20Simulation-0F766E?style=flat-square)
+![Digital Signal Processing](https://img.shields.io/badge/Digital%20Signal%20Processing-1D4ED8?style=flat-square)
+![CubeSat](https://img.shields.io/badge/CubeSat-334155?style=flat-square)
 
-### Electronics & Embedded Systems
+### ⚡ Electronics & Embedded Systems
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=flat-square\&logo=arduino\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/ESP32-E7352C?style=flat-square](https://img.shields.io/badge/ESP32-E7352C?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
-\</p>
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 ## 🎯 Research Interests
 
-- Aerospace Engineering and Space Systems.
-- Satellite Digital Twins.
+- 🛰️ Aerospace Engineering and Space Systems.
+- 🌌 Satellite Digital Twins.
 - CubeSat Architecture and Subsystems.
-- Satellite Communication Systems.
-- Orbital Mechanics and Space Mission Simulation.
-- Computational Physics and Numerical Modeling.
+- 📡 Satellite Communication Systems.
+- 🪐 Orbital Mechanics and Space Mission Simulation.
+- 🧮 Computational Physics and Numerical Modeling.
 - Signal Processing and Telecommunications.
 - Artificial Intelligence for Space Applications.
 
@@ -113,10 +107,8 @@ My long-term objective is to contribute to the development of virtual satellite 
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:0F3B68,100:020617&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:164E63,50:0F3B68,100:020617\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:0F3B68,100:020617&height=100&section=footer" width="100%" />
+</p>
 
-\<p align="center">
-&#x20; \<i>Exploring space through mathematics, electronics and computational simulation.\</i>
-\</p>
+*Exploring space through mathematics, electronics and computational simulation.*
