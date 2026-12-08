@@ -40,11 +40,13 @@ My current research focuses on the **STRaND-1 CubeSat**, particularly the charac
 
 ### 🛰️ STRaND-1 | CubeSat Simulation & Digital Twin
 
-\<p align="center">   \<a href="[https://cubesatstrand-1.vercel.app/](https://cubesatstrand-1.vercel.app/)">     \<img src="[https://img.shields.io/badge/EXPLORE-LIVE%20SIMULATION-0F766E?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE-LIVE%20SIMULATION-0F766E?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Explore Live Simulation" />   \</a>   \<a href="[https://github.com/Stefania2/cubesat](https://github.com/Stefania2/cubesat)">     \<img src="[https://img.shields.io/badge/VIEW-SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW-SOURCE%20CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Source Code" />   \</a> \</p>
+[![Live Simulation](https://img.shields.io/badge/EXPLORE-LIVE_SIMULATION-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://cubesatstrand-1.vercel.app/)
+
+[![Source Code](https://img.shields.io/badge/VIEW-SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Stefania2/cubesat)
 
 A simulation-based research project focused on the characterization and computational simulation of the electronic communication subsystem of the **STRaND-1 nanosatellite**.
 
-**Research & Simulation Components:**
+### Research & Simulation Components
 
 - 📡 RF communication link simulation.
 - 📶 FSK and BPSK digital modulation.
@@ -53,14 +55,7 @@ A simulation-based research project focused on the characterization and computat
 - 🛰️ Satellite telemetry decoding and visualization.
 - ⚙️ Computational modeling of satellite subsystems.
 
-**Technologies:**
-
-`Python` `NumPy` `Pandas` `GNU Radio` `SGP4` `Signal Processing` `RF Simulation`
-
----
-
-
-**Technologies:**
+### Technologies
 
 `Python` `NumPy` `Pandas` `GNU Radio` `SGP4` `Signal Processing` `RF Simulation`
 
