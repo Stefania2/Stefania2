@@ -1,10 +1,13 @@
+
 # 🚀 Mayelin Stefania Aguilar
 
 ### Electronic Engineering | Aerospace Systems | Satellite Simulation & Digital Twins
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B68,100:164E63&height=200&section=header&text=SPACE%20SYSTEMS%20ENGINEERING&fontSize=30&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Simulation%20%7C%20Modeling%20%7C%20Digital%20Twins&descAlignY=58&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:0F3B68,100:164E63\&height=200\&section=header\&text=SPACE%20SYSTEMS%20ENGINEERING\&fontSize=30\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=Simulation%20%7C%20Modeling%20%7C%20Digital%20Twins\&descAlignY=58\&descSize=15)" width="100%" /> \</p>
+![Space Systems Engineering](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B68,100:164E63&height=200&section=header&text=SPACE%20SYSTEMS%20ENGINEERING&fontSize=30&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Simulation%20%7C%20Modeling%20%7C%20Digital%20Twins&descAlignY=58&descSize=15)
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-Satellite%20Simulation-0F766E?style=for-the-badge](https://img.shields.io/badge/FOCUS-Satellite%20Simulation-0F766E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/RESEARCH-Digital%20Twins-1D4ED8?style=for-the-badge](https://img.shields.io/badge/RESEARCH-Digital%20Twins-1D4ED8?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/DOMAIN-Aerospace-334155?style=for-the-badge](https://img.shields.io/badge/DOMAIN-Aerospace-334155?style=for-the-badge)" /> \</p>
+![Satellite Simulation](https://img.shields.io/badge/FOCUS-Satellite%20Simulation-0F766E?style=for-the-badge)
+![Digital Twins](https://img.shields.io/badge/RESEARCH-Digital%20Twins-1D4ED8?style=for-the-badge)
+![Aerospace](https://img.shields.io/badge/DOMAIN-Aerospace-334155?style=for-the-badge)
 
 ---
 
